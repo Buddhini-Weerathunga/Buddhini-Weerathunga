@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi 👋 I'm Buddhini Weerathunga
 
-<!--
-**Buddhini-Weerathunga/Buddhini-Weerathunga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Associate Software Engineer | Full Stack Developer
 
-Here are some ideas to get you started:
+🎓 Final Year IT Undergraduate - SLIIT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technologies
+
+- PHP Laravel
+- Java Spring Boot
+- React.js
+- MERN Stack
+- JavaScript
+- Tailwind CSS
+- MySQL
+- MongoDB
+- Git & GitHub
+
+## 🛠 Skills
+
+### Backend
+Laravel | Spring Boot | Node.js
+
+### Frontend
+React.js | Tailwind CSS | HTML | CSS | JavaScript
+
+### Database
+MySQL | MongoDB
+
+## 📌 Featured Projects
+
+### BookingTour
+Tour booking platform with automated invoice generation.
+
+### Digital Voting System
+Secure voting system using Spring Boot and React.
+
+### Credit Card Fraud Detection
+Machine Learning fraud detection system using TensorFlow.
+
+### Ayurvedic Health Assistant
+AI-powered health profile analysis and recommendation system.
+
+## 📫 Contact
+
+📧 your-email@gmail.com
+
+🔗 LinkedIn:
+https://linkedin.com/in/your-linkedin
+
+🔗 GitHub:
+https://github.com/Buddhini-Weerathunga
