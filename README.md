@@ -88,27 +88,10 @@
 - Package Management
 - Booking System
 
-### 🌍 BookinTour
-- Laravel + Tailwind CSS
-- Tour Booking Platform
-- Provider Dashboard
-- Invoice Management
-- Multi-Currency Support
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
-
----
-
 ## 🌐 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: https://www.linkedin.com/in/buddhini-weerathunga-70a56630a/
+- GitHub: https://github.com/Buddhini-Weerathunga
 - Email: buddhiniweerathunga188@gmail.com
 
 ---
