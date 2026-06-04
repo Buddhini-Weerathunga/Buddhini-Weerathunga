@@ -1,62 +1,116 @@
-# Hi 👋 I'm Buddhini Weerathunga
+# Hi 👋, I'm Buddhini Imalsha Weerathunga
 
-## 🚀 Associate Software Engineer | Full Stack Developer
+### Full Stack Developer | AI & Machine Learning Enthusiast | IT Undergraduate
 
-🎓 Final Year IT Undergraduate - SLIIT
+🎓 BSc (Hons) Information Technology Undergraduate at SLIIT
 
-💻 Technologies
+💻 Passionate Full Stack Developer with experience in Laravel, Spring Boot, MERN Stack, React.js, MySQL, and MongoDB.
 
-- PHP Laravel
-- Java Spring Boot
-- React.js
-- MERN Stack
-- JavaScript
-- Tailwind CSS
-- MySQL
-- MongoDB
-- Git & GitHub
+🤖 AI & Machine Learning Developer with hands-on experience in TensorFlow, Python, Deep Learning, and Computer Vision.
 
-## 🛠 Skills
+🚀 Currently seeking opportunities as an Associate Software Engineer, Full Stack Developer, or AI/ML Engineer.
 
-### Backend
-Laravel | Spring Boot | Node.js
+---
+
+## 🚀 About Me
+
+- 🔭 Working on Full Stack Web Applications
+- 🌱 Learning DevOps, Cloud Computing, and Advanced AI
+- 💡 Interested in Software Engineering, Artificial Intelligence, and Machine Learning
+- 📫 Email: buddhiniweerathunga188@gmail.com
+- 🌍 Location: Sri Lanka
+
+---
+
+## 🛠️ Tech Stack
 
 ### Frontend
-React.js | Tailwind CSS | HTML | CSS | JavaScript
+![My Skills](https://skillicons.dev/icons?i=react,nextjs,html,css,bootstrap,tailwind,js)
 
-### Database
-MySQL | MongoDB
+### Backend
+![My Skills](https://skillicons.dev/icons?i=laravel,php,nodejs,java,spring)
 
-## 📌 Featured Projects
+### Databases
+![My Skills](https://skillicons.dev/icons?i=mysql,mongodb)
 
-### BookingTour
-Tour booking platform with automated invoice generation.
+### AI / Machine Learning
+![My Skills](https://skillicons.dev/icons?i=python,tensorflow)
 
-### Digital Voting System
-Secure voting system using Spring Boot and React.
+### Tools
+![My Skills](https://skillicons.dev/icons?i=git,github,postman,vscode)
 
-### Credit Card Fraud Detection
-Machine Learning fraud detection system using TensorFlow.
+---
 
-### Ayurvedic Health Assistant
-AI-powered health profile analysis and recommendation system.
+## 💼 Professional Experience
 
-## 📫 Contact
+### Intern Full Stack Developer
+**E-Support Technologies**
+- Laravel Development
+- CRUD Systems
+- Tailwind CSS UI Development
+- MySQL Database Management
+- REST API Integration
 
-📧 your-email@gmail.com
+### Junior / Associate Full Stack Developer
+**Ceylon Business Partners (PVT) Ltd**
+- ERP Development
+- Booking Management Systems
+- Authentication & Authorization
+- Laravel Full Stack Development
+- API Development & Integration
 
-🔗 LinkedIn:
-https://linkedin.com/in/your-linkedin
+---
 
-🔗 GitHub:
-https://github.com/Buddhini-Weerathunga
+## 🚀 Featured Projects
 
-## 💻 Tech Stack
+### 🐍 AI-Based Snake Identification and Risk Alert System
+- MERN Stack + Python
+- MobileNetV2 Deep Learning Model
+- Snake Species Classification
+- Risk Alerts & First Aid Guidance
+- Real-time Image Prediction
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
+### 💳 Credit Card Fraud Detection System
+- Python & TensorFlow
+- Deep Neural Network (DNN)
+- Fraud Transaction Detection
+- Precision, Recall & F1 Score Evaluation
+
+### 🍳 Cooking Learning Platform
+- Spring Boot + React + MySQL
+- Course Management
+- Student Enrollment
+- Role-Based Authentication
+
+### ✈️ Travel Management Application
+- MERN Stack
+- OTP Authentication
+- Package Management
+- Booking System
+
+### 🌍 BookinTour
+- Laravel + Tailwind CSS
+- Tour Booking Platform
+- Provider Dashboard
+- Invoice Management
+- Multi-Currency Support
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
+
+---
+
+## 🌐 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
+- GitHub: https://github.com/YOUR_USERNAME
+- Email: buddhiniweerathunga188@gmail.com
+
+---
+
+⭐ "Building Full Stack Applications and AI Solutions to solve real-world problems."
