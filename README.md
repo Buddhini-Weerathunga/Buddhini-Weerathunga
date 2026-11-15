@@ -1,8 +1,8 @@
 # Hi 👋, I'm Buddhini Imalsha Weerathunga
 
-### Full Stack Developer | AI & Machine Learning Enthusiast | IT Undergraduate
+### Full Stack Developer | AI & Machine Learning Enthusiast | IT Fresh Graduate
 
-🎓 BSc (Hons) Information Technology Undergraduate at SLIIT
+🎓 BSc (Hons) Information Technology graduate at SLIIT
 
 💻 Passionate Full Stack Developer with experience in Laravel, Spring Boot, MERN Stack, React.js, MySQL, and MongoDB.
 
